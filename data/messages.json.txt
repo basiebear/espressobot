@@ -1,0 +1,12 @@
+{
+  "hello": [
+    "Hello cutie pie",
+    "fuck you.!",
+    "Miss me?"
+  ],
+  "goodbye": [
+    "NOOOO babygirrlll don't leaave",
+    "You can't do this to your alpha...",
+    "Ok?"
+  ]
+}
